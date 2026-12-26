@@ -64,5 +64,9 @@ Program pdp11_8031_v4.hex (1,514 bytes, 0x0000-0x0616) onto a 2764 UV EPROM
 (Substitute your exact 2764 chip part number as needed.)
 ================================================================================
 
-Have fun! JC 26-12-2026
+This is an expedition into gemini ai.
+The whole thing including documentation is vibecoded.
+It turns out that it is a good way for me to still create something real from my imaginations and ideas, now that my brain is deteriorating. Gramps can't hold the program in his head like he used to. I found it very satisfying and rewarding, especially the struggle to convince the llm that this chip selection trick would really work. I had to make a simulation in Logisim Evolution to do that.
+
+Have fun, and keep on programming! JC 26-12-2026
 
